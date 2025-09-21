@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+
+</head>
+<body>
+     
+   <div id="cruds">
+   <div id="head"> 
+    <h2>cruds</h2>
+    <h2>create read update delete system</h2>
+   </div>
+   <div class="input">
+    <input type="text" id="title" placeholder="title">
+
+    <div class="price">
+        <input onkeyup="getinput()" type="number" placeholder="price" id="price">
+        <input onkeyup="getinput()"type="number" placeholder="taxes" id="taxes">
+        <input onkeyup="getinput()"type="number" placeholder="ads" id="ads">
+        <input onkeyup="getinput()"type="number" placeholder="discount" id="discount">
+        <small id="total"></small>
+    </div>
+<input placeholder="count" type="number" id="count">
+<input placeholder="category" type="number" id="category">
+<button id="submit">create</button>
+   </div>
+
+   <div id="output">
+    <div class="block">
+        <input onkeyup="searchdata(this.value)" type="text" placeholder="search" id="search">
+    </div>
+    <div class="searchby">
+        <button onclick="getsearch(this.id)" id="category">category</button>
+        <button onclick="getsearch(this.id)" id="title">title</button>
+    </div>
+    <div id="deletebtn"></div>
+    <table> 
+        <tr>
+            <th>id</th>
+            <th>title</th>
+            <th>price</th>
+            <th>taxes</th>
+            <th>ads</th>
+            <th>discount</th>
+            <th>total</th>
+            <th>category</th>
+            <th>update</th>
+            <th>delete</th>
+        </tr>
+        <tbody id="tbody">
+           
+           
+        </tbody>
+    </table>
+   </div>
+</div>
+<script src="main.js"></script>
+</body> 
+</html>
